@@ -1,0 +1,12 @@
+flask
+opencv-python
+tensorflow
+numpy
+scikit-learn
+matplotlib
+pandas
+PyYAML
+imutils
+tqdm
+ffmpeg-python
+opencv-python-headless
